@@ -4,7 +4,7 @@ description: "Sichert das Erfahrungswissen des Seniorchefs, Inhabers oder einer 
 license: MIT
 metadata:
   version: 1.1.0
-  basiert-auf: arquiteto-de-empresa (c-level-advisor-de)
+  basiert-auf: arquiteto-de-empresa (alirezarezvani/claude-skills, c-level-advisor)
   category: c-level
   domain: wissensmanagement-nachfolge
   python-tools: scaffold_bundle.py, okf_linter.py, index_generator.py

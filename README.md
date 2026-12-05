@@ -318,4 +318,4 @@ cd copilot/wissenssicherung && zip -r ../wissenssicherung-copilot.zip . -x '*.DS
 
 ## 11. Herkunft und Lizenz
 
-Abgeleitet vom Skill `arquiteto-de-empresa` aus der Sammlung [c-level-advisor-de](https://github.com/DockhornM/c-level-advisor-de), die auf einem MIT-lizenzierten Original beruht, und für Wissenssicherung und Nachfolge im Mittelstand umgebaut. Lizenz: MIT, siehe [`LICENSE`](LICENSE).
+Abgeleitet vom Skill [`arquiteto-de-empresa`](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/skills/arquiteto-de-empresa) (Autor: leoal) aus der Sammlung [C-Level Advisor Skills](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor) von Alireza Rezvani (MIT-Lizenz), ins Deutsche übertragen und für Wissenssicherung und Nachfolge im Mittelstand umgebaut. Lizenz: MIT, siehe [`LICENSE`](LICENSE).
